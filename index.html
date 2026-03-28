@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quadro de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="todo-container">
+        <header>
+            <h1>Quadro de Tarefas</h1>
+        </header>
+        
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="O que você precisa fazer?">
+            <button id="addBtn">Adicionar</button>
+        </div>
+
+        <div class="board">
+            <div class="column col-fazer">
+                <h2>A Fazer</h2>
+                <ul id="list-fazer" data-status="fazer"></ul>
+            </div>
+
+            <div class="column col-fazendo">
+                <h2>Fazendo</h2>
+                <ul id="list-fazendo" data-status="fazendo"></ul>
+            </div>
+
+            <div class="column col-feito">
+                <h2>Feito</h2>
+                <ul id="list-feito" data-status="feito"></ul>
+            </div>
+        </div>
+
+        <button id="clearAllBtn" class="clear-btn">Limpar Todas as Tarefas</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
